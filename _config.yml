@@ -1,0 +1,17 @@
+title: KaRadio32_4
+tagline: ESP32 Internet Radio Firmware
+description: >-
+  KaRadio32 is an ESP-IDF based internet radio firmware for ESP32 and
+  ESP32-S3, featuring AAC, HLS, Bluetooth A2DP, OTA updates and multiple
+  display drivers.
+
+url: https://adhelor.github.io
+baseurl: /KaRadio32_4
+
+lang: en-US
+
+author:
+  name: Adhelor
+
+plugins:
+  - jekyll-seo-tag
